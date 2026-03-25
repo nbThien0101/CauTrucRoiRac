@@ -3,7 +3,7 @@
 using namespace std;
 
 int findMinCity(int currentCity, int graph[20][20], bool visited[20], int n) {
-    int minDistance = INT_MAX;
+    int minDistance = 999999;
     int minCity = -1;
     for (int i = 0; i < n; i++) {
         if (!visited[i] && graph[currentCity][i] < minDistance) {
